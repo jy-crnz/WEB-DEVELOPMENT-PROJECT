@@ -1,0 +1,133 @@
+<!-- 
+Cerniaz, Jay Lawrence C.
+BSIT - 3A
+WEB DEVELOPMENT PROJECT 
+-->
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BluePeak Fitness</title>
+    <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+    <header class="hero">
+        <nav class="navbar">
+        <div class="logo">BluePeak Fitness</div>
+        <ul class="nav-links">
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </nav>
+        <section class="hero-content">
+        <h1>Push Beyond Your Limits</h1>
+        <p>Your journey to peak fitness starts here.</p>
+
+        <a href="#programs" class="btn">Explore Programs</a>
+        </section>
+    </header>
+
+    <section id="programs" class="programs">
+        <h2>Workout Programs</h2>
+    <div class="filters">
+    <button data-filter="all" class="filter-btn active">All</button>
+    <button data-filter="beginner" class="filter-btn">Beginner</button>
+    <button data-filter="intermediate" class="filter-btn">Intermediate</button>
+    <button data-filter="advanced" class="filter-btn">Advanced</button>
+    </div>
+
+    <div class="program-list">
+    <div class="program-card" data-level="Beginner" data-category="beginner">
+        <h3>Full Body Starter</h3>
+        <div class="program-details">
+        <ul>
+            <li>Squats: 3 sets x 12 reps</li>
+            <li>Push-ups: 3 sets x 10 reps</li>
+            <li>Plank: 3 sets x 30 sec</li>
+            <li>Duration: 45 minutes</li>
+        </ul>
+        </div>
+    </div>
+
+    <div class="program-card" data-level="Intermediate" data-category="intermediate">
+        <h3>Strength Training</h3>
+        <div class="program-details">
+        <ul>
+            <li>Deadlifts: 4 sets x 8 reps</li>
+            <li>Bench Press: 4 sets x 10 reps</li>
+            <li>Pull-ups: 3 sets x 8 reps</li>
+            <li>Duration: 60 minutes</li>
+        </ul>
+        </div>
+    </div>
+
+    <div class="program-card" data-level="Advanced" data-category="advanced">
+        <h3>HIIT Extreme</h3>
+        <div class="program-details">
+        <ul>
+            <li>Burpees: 5 sets x 20 reps</li>
+            <li>Mountain Climbers: 5 sets x 30 sec</li>
+            <li>Jump Squats: 5 sets x 15 reps</li>
+            <li>Duration: 50 minutes</li>
+        </ul>
+        </div>
+    </div>
+
+    <div class="program-card" data-level="Beginner" data-category="beginner">
+        <h3>Core Starter</h3>
+        <div class="program-details">
+        <ul>
+            <li>Crunches: 3 sets x 15 reps</li>
+            <li>Leg Raises: 3 sets x 12 reps</li>
+            <li>Plank: 3 sets x 40 sec</li>
+            <li>Duration: 35 minutes</li>
+        </ul>
+        </div>
+    </div>
+    </div>
+
+    </section>
+
+    <section id="tools" class="tools">
+        <h2>Fitness Tools</h2>
+
+        <div class="tool-box">
+        <h3>BMI Calculator</h3>
+        <input id="bmi-height" type="number" placeholder="Height (cm)">
+        <input id="bmi-weight" type="number" placeholder="Weight (kg)">
+        <button onclick="calculateBMI()">Calculate</button>
+        <p id="bmi-result"></p>
+        </div>
+
+        <div class="tool-box">
+        <h3>Calorie Intake Estimator</h3>
+        <input id="cal-age" type="number" placeholder="Age">
+        <input id="cal-weight" type="number" placeholder="Weight (kg)">
+        <input id="cal-height" type="number" placeholder="Height (cm)">
+        <select id="cal-activity">
+            <option value="1.2">Sedentary</option>
+            <option value="1.375">Lightly Active</option>
+            <option value="1.55">Moderately Active</option>
+            <option value="1.725">Very Active</option>
+        </select>
+        <button onclick="calculateCalories()">Estimate</button>
+        <p id="cal-result"></p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+        <input id="name" type="text" placeholder="Full Name">
+        <input id="email" type="email" placeholder="Email">
+        <textarea id="message" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+        <p id="form-status"></p>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
